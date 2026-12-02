@@ -14,5 +14,9 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    { "source": "/ap-courses", "destination": "/", "permanent": false },
+    { "source": "/ap-courses/(.*)", "destination": "/", "permanent": false }
   ]
 }
